@@ -1,6 +1,6 @@
 // Arizona VA Benefits & Education — offline service worker.
 // Cache-first for same-origin GETs only; never caches cross-origin or non-OK responses.
-const CACHE = 'az-vet-benefits-v1';
+const CACHE = 'az-vet-benefits-v2';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', (event) => {
